@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480" width="1280" height="960">
+  <rect width="640" height="480" fill="#141414"/>
+  <ellipse cx="320" cy="320" rx="150" ry="18" fill="#0B0B0B"/>
+  <path d="M250 140l70-36 70 36v150l-70 36-70-36z" fill="#222222"/>
+  <path d="M250 140l70 36 70-36M320 176v150" fill="none" stroke="#ffffff" stroke-opacity=".22"/>
+  <circle cx="285" cy="222" r="18" fill="none" stroke="#CEF49E" stroke-width="2"/>
+  <rect x="420" y="96" width="132" height="44" rx="22" fill="#CEF49E"/>
+  <rect x="440" y="112" width="92" height="12" rx="4" fill="#0B0B0B"/>
+  <path d="M420 118h-26l-30 40" fill="none" stroke="#CEF49E" stroke-width="2"/>
+  <rect x="88" y="214" width="120" height="34" rx="6" fill="none" stroke="#ffffff" stroke-opacity=".45"/>
+  <rect x="102" y="226" width="80" height="10" rx="3" fill="#ffffff" fill-opacity=".7"/>
+  <path d="M208 231h30" stroke="#ffffff" stroke-opacity=".45"/>
+  <text x="40" y="430" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" letter-spacing="3" fill="#CEF49E">BRAND &amp; PROMO</text>
+  <text x="600" y="430" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="13" letter-spacing="2" fill="#A0A0A0">REPLACE THUMBNAIL</text>
+</svg>

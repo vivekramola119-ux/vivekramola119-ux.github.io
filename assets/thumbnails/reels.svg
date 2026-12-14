@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480" width="1280" height="960">
+  <rect width="640" height="480" fill="#141414"/>
+  <g stroke="#ffffff" stroke-opacity=".06"><path d="M0 120h640M0 240h640M0 360h640M160 0v480M320 0v480M480 0v480"/></g>
+  <rect x="118" y="92" width="130" height="232" rx="16" fill="#1c1c1c" stroke="#ffffff" stroke-opacity=".18" transform="rotate(-8 183 208)"/>
+  <rect x="392" y="92" width="130" height="232" rx="16" fill="#1c1c1c" stroke="#ffffff" stroke-opacity=".18" transform="rotate(8 457 208)"/>
+  <rect x="245" y="56" width="150" height="268" rx="18" fill="#0B0B0B" stroke="#CEF49E" stroke-width="2"/>
+  <rect x="262" y="200" width="116" height="22" rx="5" fill="#CEF49E"/>
+  <rect x="276" y="230" width="88" height="14" rx="4" fill="#ffffff" fill-opacity=".85"/>
+  <circle cx="320" cy="130" r="22" fill="none" stroke="#ffffff" stroke-opacity=".5"/>
+  <path d="M314 120v20l17-10z" fill="#ffffff" fill-opacity=".7"/>
+  <rect x="262" y="300" width="116" height="3" rx="1.5" fill="#ffffff" fill-opacity=".2"/>
+  <rect x="262" y="300" width="62" height="3" rx="1.5" fill="#CEF49E"/>
+  <text x="40" y="430" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" letter-spacing="3" fill="#CEF49E">SHORT-FORM</text>
+  <text x="600" y="430" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="13" letter-spacing="2" fill="#A0A0A0">9:16 · REPLACE THUMBNAIL</text>
+</svg>

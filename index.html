@@ -1,0 +1,485 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Vivek Ramola — Video Editor &amp; Motion Graphics Designer</title>
+  <meta name="claude:search" content="A dark, cinematic one-page portfolio for a freelance video editor and motion graphics designer. Visitors watch a showreel, filter a grid of project videos by category, read skills, an about section and a four-step editing process, and get in touch by email, phone or WhatsApp. Lime-green accents on near-black, like a creative studio site.">
+  <meta name="description" content="Vivek Ramola is a freelance video editor and motion graphics designer. Short-form reels, YouTube long-form, talking-head videos, motion graphics, cinematic and brand edits for creators, brands and agencies worldwide.">
+  <meta name="author" content="Vivek Ramola">
+  <meta name="theme-color" content="#0B0B0B">
+
+  <!-- Open Graph / social preview -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Vivek Ramola — Video Editor &amp; Motion Graphics Designer">
+  <meta property="og:description" content="Turning raw footage into engaging visual stories. Reels, YouTube edits, motion graphics and brand videos.">
+  <meta property="og:image" content="assets/thumbnails/showreel-poster.svg">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="icon" href="assets/images/favicon.svg" type="image/svg+xml">
+
+  <!-- Fonts (the only external dependency; the site falls back to system fonts if blocked) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Vivek Ramola",
+    "jobTitle": "Video Editor & Motion Graphics Designer",
+    "email": "mailto:vivekramola119@gmail.com",
+    "telephone": "+91-8865011567"
+  }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- ============ HEADER ============ -->
+  <header class="header" id="header">
+    <div class="container header__inner">
+      <a class="logo" href="#top" aria-label="Vivek Ramola — back to top">
+        <span class="logo__mark" aria-hidden="true">VR</span>
+        <span class="logo__name">Vivek Ramola</span>
+      </a>
+
+      <nav class="nav" id="nav" aria-label="Primary">
+        <ul class="nav__list">
+          <li><a class="nav__link" href="#work">Work</a></li>
+          <li><a class="nav__link" href="#showreel">Showreel</a></li>
+          <li><a class="nav__link" href="#skills">Skills</a></li>
+          <li><a class="nav__link" href="#about">About</a></li>
+          <li><a class="nav__link" href="#process">Process</a></li>
+          <li><a class="nav__link" href="#contact">Contact</a></li>
+        </ul>
+        <a class="btn btn--primary btn--sm nav__cta" href="#contact">Let's Talk</a>
+      </nav>
+
+      <button class="nav-toggle" id="navToggle" aria-controls="nav" aria-expanded="false" aria-label="Open menu">
+        <span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <!-- ============ HERO ============ -->
+    <section class="hero" id="top" aria-labelledby="hero-title">
+      <div class="hero__bg" aria-hidden="true">
+        <div class="hero__grid"></div>
+        <div class="hero__playhead"></div>
+        <span class="hero__frame hero__frame--1"></span>
+        <span class="hero__frame hero__frame--2"></span>
+        <span class="hero__frame hero__frame--3"></span>
+      </div>
+
+      <div class="container hero__inner">
+        <div class="hero__top" data-reveal>
+          <p class="status"><span class="status__dot" aria-hidden="true"></span>Available for Freelance Projects</p>
+          <p class="hero__loc">Remote · Worldwide</p>
+        </div>
+
+        <h1 class="hero__title" id="hero-title">
+          <span class="hero__line"><span data-reveal="up">VIVEK</span></span>
+          <span class="hero__line"><span data-reveal="up" style="--d:.08s">RAMOLA<span class="hero__dot">.</span></span></span>
+        </h1>
+
+        <div class="hero__grid-2">
+          <div class="hero__copy">
+            <p class="hero__role" data-reveal style="--d:.15s">Video Editor &amp; Motion Graphics Designer</p>
+            <p class="hero__tagline" data-reveal style="--d:.2s">“Turning Raw Footage Into Engaging Visual Stories.”</p>
+            <p class="hero__intro" data-reveal style="--d:.25s">
+              I edit short-form reels, YouTube videos, talking-head content and motion graphics for
+              creators, brands and agencies — paced to hold attention, polished to look premium, and
+              built around a clear story.
+            </p>
+            <div class="hero__ctas" data-reveal style="--d:.3s">
+              <a class="btn btn--primary" href="#work">
+                View My Work
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+              </a>
+              <a class="btn btn--ghost" href="#contact">Let's Work Together</a>
+            </div>
+          </div>
+
+          <!-- Hero showreel preview (muted loop). Source is set in script.js → SITE.heroPreview -->
+          <a class="hero__reel" href="#showreel" data-reveal style="--d:.2s" aria-label="Watch the full showreel">
+            <div class="frame">
+              <video class="frame__video" id="heroVideo" muted loop playsinline preload="none"
+                     poster="assets/thumbnails/showreel-poster.svg"></video>
+              <span class="frame__corner frame__corner--tl" aria-hidden="true"></span>
+              <span class="frame__corner frame__corner--tr" aria-hidden="true"></span>
+              <span class="frame__corner frame__corner--bl" aria-hidden="true"></span>
+              <span class="frame__corner frame__corner--br" aria-hidden="true"></span>
+              <div class="frame__hud" aria-hidden="true">
+                <span class="frame__rec"><i></i>REC</span>
+                <span class="frame__tc" id="heroTimecode">00:00:00:00</span>
+              </div>
+              <div class="frame__bottom" aria-hidden="true">
+                <span>Showreel 2026</span>
+                <span class="frame__watch">
+                  <svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
+                  Watch full reel
+                </span>
+              </div>
+            </div>
+          </a>
+        </div>
+      </div>
+
+      <div class="marquee" aria-hidden="true">
+        <div class="marquee__track">
+          <span>Short-Form Reels</span><i>✦</i><span>YouTube Editing</span><i>✦</i><span>Motion Graphics</span><i>✦</i>
+          <span>Color Grading</span><i>✦</i><span>Sound Design</span><i>✦</i><span>Captions &amp; Subtitles</span><i>✦</i>
+          <span>Short-Form Reels</span><i>✦</i><span>YouTube Editing</span><i>✦</i><span>Motion Graphics</span><i>✦</i>
+          <span>Color Grading</span><i>✦</i><span>Sound Design</span><i>✦</i><span>Captions &amp; Subtitles</span><i>✦</i>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ SHOWREEL ============ -->
+    <section class="section showreel" id="showreel" aria-labelledby="showreel-title">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow" data-reveal><span>01</span> Showreel</p>
+          <h2 class="section-title" id="showreel-title" data-reveal style="--d:.05s">A quick cut of <em>what I do.</em></h2>
+          <p class="section-sub" data-reveal style="--d:.1s">Pacing, motion, color and sound — the craft behind every edit, compressed into one reel.</p>
+        </div>
+
+        <!-- Video URL is set in script.js → SITE.showreel (MP4, YouTube or Vimeo link) -->
+        <div class="player" id="showreelPlayer" data-reveal>
+          <img class="player__poster" src="assets/thumbnails/showreel-poster.svg" alt="" width="1280" height="720">
+          <span class="frame__corner frame__corner--tl" aria-hidden="true"></span>
+          <span class="frame__corner frame__corner--tr" aria-hidden="true"></span>
+          <span class="frame__corner frame__corner--bl" aria-hidden="true"></span>
+          <span class="frame__corner frame__corner--br" aria-hidden="true"></span>
+          <div class="player__meta" aria-hidden="true">
+            <span>VR — Showreel</span>
+            <span>16:9</span>
+          </div>
+          <button class="player__play" id="showreelPlay" type="button" aria-label="Play showreel">
+            <span class="player__play-ring" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
+            </span>
+            <span class="player__play-label">Play Showreel</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ WORK ============ -->
+    <section class="section work" id="work" aria-labelledby="work-title">
+      <div class="container">
+        <div class="section-head section-head--split">
+          <div>
+            <p class="eyebrow" data-reveal><span>02</span> Selected Work</p>
+            <h2 class="section-title" id="work-title" data-reveal style="--d:.05s">Projects &amp; <em>edits.</em></h2>
+          </div>
+          <p class="section-sub" data-reveal style="--d:.1s">A selection across formats — from vertical reels to long-form YouTube and motion design. Hover to preview, click to play.</p>
+        </div>
+
+        <div class="filters" role="group" aria-label="Filter projects by category" id="filters" data-reveal>
+          <!-- Filter buttons are generated from the CATEGORIES list in script.js -->
+        </div>
+
+        <div class="work-grid" id="workGrid" aria-live="polite">
+          <!-- Project cards are generated from the PROJECTS list in script.js -->
+        </div>
+
+        <noscript>
+          <p class="noscript">Enable JavaScript to browse the project gallery.</p>
+        </noscript>
+      </div>
+    </section>
+
+    <!-- ============ SKILLS ============ -->
+    <section class="section skills" id="skills" aria-labelledby="skills-title">
+      <div class="container">
+        <div class="section-head section-head--split">
+          <div>
+            <p class="eyebrow" data-reveal><span>03</span> Skills &amp; Expertise</p>
+            <h2 class="section-title" id="skills-title" data-reveal style="--d:.05s">Everything an edit <em>needs.</em></h2>
+          </div>
+          <p class="section-sub" data-reveal style="--d:.1s">From the first rough cut to the final export — story, motion, color and sound handled end-to-end.</p>
+        </div>
+
+        <ul class="skills-grid">
+          <li class="skill" data-reveal>
+            <span class="skill__num">01</span>
+            <svg class="skill__icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 9h18M8 5v4M16 5v4"/></svg>
+            <h3>Professional Video Editing</h3>
+            <p>Clean, purposeful cuts with pacing that keeps viewers watching.</p>
+          </li>
+          <li class="skill" data-reveal style="--d:.04s">
+            <span class="skill__num">02</span>
+            <svg class="skill__icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="8" cy="8" r="4"/><rect x="12" y="12" width="9" height="9" rx="1.5"/><path d="M4 20l4-4"/></svg>
+            <h3>Motion Graphics</h3>
+            <p>Animated titles, callouts and graphics that explain and engage.</p>
+          </li>
+          <li class="skill" data-reveal style="--d:.08s">
+            <span class="skill__num">03</span>
+            <svg class="skill__icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M8 16l2.6-8h1l2.6 8M9 13.5h5M16.5 8v8"/></svg>
+            <h3>Adobe After Effects</h3>
+            <p>Keyframed animation, kinetic type, compositing and effects.</p>
+          </li>
+          <li class="skill" data-reveal style="--d:.12s">
+            <span class="skill__num">04</span>
+            <svg class="skill__icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M8 16V8h3a2.5 2.5 0 010 5H8M15 16v-5m0 1.5c.5-1 1.3-1.5 2.5-1.5"/></svg>
+            <h3>Adobe Premiere Pro</h3>
+            <p>Multicam, timeline organisation and fast, reliable delivery.</p>
+          </li>
+          <li class="skill" data-reveal>
+            <span class="skill__num">05</span>
+            <svg class="skill__icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="7" y="2" width="10" height="20" rx="2.5"/><path d="M11 18h2"/></svg>
+            <h3>Short-Form Content Editing</h3>
+            <p>Hook-first reels, Shorts and TikToks built for the vertical feed.</p>
+          </li>
+          <li class="skill" data-reveal style="--d:.04s">
+            <span class="skill__num">06</span>
+            <svg class="skill__icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="5" width="20" height="14" rx="4"/><path d="M10 9v6l5-3z"/></svg>
+            <h3>YouTube Video Editing</h3>
+            <p>Long-form structure, chapters, B-roll and retention-minded cuts.</p>
+          </li>
+          <li class="skill" data-reveal style="--d:.08s">
+            <span class="skill__num">07</span>
+            <svg class="skill__icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 3v18M12 3a9 9 0 010 18"/></svg>
+            <h3>Color Correction &amp; Grading</h3>
+            <p>Balanced, consistent footage with a look that fits the mood.</p>
+          </li>
+          <li class="skill" data-reveal style="--d:.12s">
+            <span class="skill__num">08</span>
+            <svg class="skill__icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12h2M7 8v8M11 4v16M15 7v10M19 10v4M21 12h0"/></svg>
+            <h3>Sound Design &amp; Audio Sync</h3>
+            <p>Clean dialogue, music edits, SFX and perfectly synced audio.</p>
+          </li>
+          <li class="skill" data-reveal>
+            <span class="skill__num">09</span>
+            <svg class="skill__icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="M6 15h5M13 15h5M6 11h3M11 11h7"/></svg>
+            <h3>Captions &amp; Subtitles</h3>
+            <p>Styled, accurate captions — animated or clean — in any format.</p>
+          </li>
+          <li class="skill" data-reveal style="--d:.04s">
+            <span class="skill__num">10</span>
+            <svg class="skill__icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 19V5a1 1 0 011-1h11l4 4v11a1 1 0 01-1 1H5a1 1 0 01-1-1z"/><path d="M8 9h6M8 13h8M8 17h5"/></svg>
+            <h3>Visual Storytelling</h3>
+            <p>Structuring footage into a narrative with a beginning, build and payoff.</p>
+          </li>
+          <li class="skill" data-reveal style="--d:.08s">
+            <span class="skill__num">11</span>
+            <svg class="skill__icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="6" width="9" height="12" rx="1.5"/><rect x="13" y="6" width="9" height="12" rx="1.5"/><path d="M9 12h6m-2-2l2 2-2 2"/></svg>
+            <h3>Transitions &amp; Animation</h3>
+            <p>Seamless, motivated transitions that move the story forward.</p>
+          </li>
+          <li class="skill" data-reveal style="--d:.12s">
+            <span class="skill__num">12</span>
+            <svg class="skill__icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="6" cy="12" r="2.5"/><circle cx="18" cy="6" r="2.5"/><circle cx="18" cy="18" r="2.5"/><path d="M8.2 10.8l7.6-3.6M8.2 13.2l7.6 3.6"/></svg>
+            <h3>Social Media Content Editing</h3>
+            <p>Platform-ready versions in 9:16, 1:1, 4:5 and 16:9.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ============ ABOUT ============ -->
+    <section class="section about" id="about" aria-labelledby="about-title">
+      <div class="container about__inner">
+        <figure class="about__portrait" data-reveal>
+          <!-- Replace with your photo: assets/images/portrait.jpg (4:5 ratio works best) -->
+          <img src="assets/images/portrait-placeholder.svg" alt="Portrait of Vivek Ramola" width="800" height="1000" loading="lazy">
+          <span class="frame__corner frame__corner--tl" aria-hidden="true"></span>
+          <span class="frame__corner frame__corner--br" aria-hidden="true"></span>
+          <figcaption class="about__tag"><span class="status__dot" aria-hidden="true"></span>Vivek Ramola — Editor</figcaption>
+        </figure>
+
+        <div class="about__copy">
+          <p class="eyebrow" data-reveal><span>04</span> About</p>
+          <h2 class="section-title" id="about-title" data-reveal style="--d:.05s">A Little <em>About Me</em></h2>
+          <div class="about__text">
+            <p class="about__lead" data-reveal style="--d:.1s">I'm Vivek Ramola, a professional video editor and motion graphics designer passionate about creating engaging visual content.</p>
+            <p data-reveal style="--d:.12s">I specialize in transforming raw footage into polished, visually appealing videos through creative editing, motion graphics, smooth transitions, sound design, and storytelling.</p>
+            <p data-reveal style="--d:.14s">My focus is on delivering high-quality content that captures attention, communicates ideas effectively, and helps creators and brands connect with their audiences.</p>
+            <p data-reveal style="--d:.16s">I'm always interested in building long-term creative partnerships and working on exciting projects.</p>
+          </div>
+
+          <dl class="about__facts" data-reveal style="--d:.2s">
+            <div><dt>Tools</dt><dd>Premiere Pro · After Effects</dd></div>
+            <div><dt>Formats</dt><dd>9:16 · 16:9 · 1:1 · 4:5</dd></div>
+            <div><dt>Working</dt><dd>Remote, with clients worldwide</dd></div>
+          </dl>
+
+          <a class="btn btn--ghost" href="#contact" data-reveal style="--d:.24s">Start a conversation</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ PROCESS ============ -->
+    <section class="section process" id="process" aria-labelledby="process-title">
+      <div class="container">
+        <div class="section-head section-head--split">
+          <div>
+            <p class="eyebrow" data-reveal><span>05</span> My Editing Process</p>
+            <h2 class="section-title" id="process-title" data-reveal style="--d:.05s">From raw footage to <em>final cut.</em></h2>
+          </div>
+          <p class="section-sub" data-reveal style="--d:.1s">A simple, transparent workflow so you always know where your project stands.</p>
+        </div>
+
+        <div class="timeline-wrap" id="timeline">
+        <div class="timeline__progress" aria-hidden="true"><span></span></div>
+        <ol class="timeline">
+          <li class="step" data-reveal>
+            <span class="step__node" aria-hidden="true"></span>
+            <span class="step__num">01</span>
+            <h3>Understanding the Vision</h3>
+            <p>We talk through goals, audience, platform and references, so the edit is aimed at the right result from day one.</p>
+          </li>
+          <li class="step" data-reveal style="--d:.08s">
+            <span class="step__node" aria-hidden="true"></span>
+            <span class="step__num">02</span>
+            <h3>Creative Editing</h3>
+            <p>I build the story — selects, structure and pacing — then layer motion graphics, captions, color and sound.</p>
+          </li>
+          <li class="step" data-reveal style="--d:.16s">
+            <span class="step__node" aria-hidden="true"></span>
+            <span class="step__num">03</span>
+            <h3>Refinement &amp; Feedback</h3>
+            <p>You review a draft and share notes. I refine timing, visuals and audio until it feels exactly right.</p>
+          </li>
+          <li class="step" data-reveal style="--d:.24s">
+            <span class="step__node" aria-hidden="true"></span>
+            <span class="step__num">04</span>
+            <h3>Final Delivery</h3>
+            <p>Export in the formats and aspect ratios you need, optimised for every platform it's going to.</p>
+          </li>
+        </ol>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CONTACT ============ -->
+    <section class="section contact" id="contact" aria-labelledby="contact-title">
+      <div class="container">
+        <div class="contact__head">
+          <p class="eyebrow" data-reveal><span>06</span> Contact</p>
+          <h2 class="contact__title" id="contact-title" data-reveal style="--d:.05s">Have a Project <em>in Mind?</em></h2>
+          <p class="section-sub" data-reveal style="--d:.1s">Let's create something impactful together.</p>
+        </div>
+
+        <div class="contact__grid">
+          <div class="contact__info" data-reveal>
+            <ul class="contact__list">
+              <li>
+                <span class="contact__label">Name</span>
+                <span class="contact__value">Vivek Ramola</span>
+              </li>
+              <li>
+                <span class="contact__label">Phone</span>
+                <a class="contact__value link" href="tel:+918865011567">+91 8865011567</a>
+              </li>
+              <li>
+                <span class="contact__label">Email</span>
+                <a class="contact__value link" href="mailto:vivekramola119@gmail.com">vivekramola119@gmail.com</a>
+              </li>
+            </ul>
+
+            <a class="btn btn--whatsapp" href="https://wa.me/918865011567?text=Hi%20Vivek%2C%20I%20saw%20your%20portfolio%20and%20would%20like%20to%20discuss%20a%20video%20project." target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 00-8.6 15.1L2 22l5-1.3A10 10 0 1012 2zm0 18.2a8.2 8.2 0 01-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1112 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 01-3.3-2.9c-.3-.4.3-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 00-.7.3 3 3 0 00-.9 2.2 5.2 5.2 0 001.1 2.7 11.8 11.8 0 004.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 001.8-1.2 2.2 2.2 0 00.2-1.2c-.1-.1-.3-.2-.6-.3z"/></svg>
+              Chat on WhatsApp
+            </a>
+
+            <div class="socials">
+              <p class="contact__label">Elsewhere</p>
+              <!-- Replace the # with your profile URLs -->
+              <a class="social" href="#" aria-label="Instagram (link coming soon)" data-placeholder>
+                <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".6"/></svg>
+                Instagram
+              </a>
+              <a class="social" href="#" aria-label="LinkedIn (link coming soon)" data-placeholder>
+                <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M8 10v7M8 7v.01M12 17v-4a2 2 0 014 0v4M12 10v7"/></svg>
+                LinkedIn
+              </a>
+              <a class="social" href="#" aria-label="Behance (link coming soon)" data-placeholder>
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7h5a2.5 2.5 0 010 5H3zM3 12h5.5a2.5 2.5 0 010 5H3zM14 13.5h7a3.5 3.5 0 10-1 2.5M15 7h5"/></svg>
+                Behance
+              </a>
+            </div>
+          </div>
+
+          <!-- mailto-based form: opens the visitor's email app with the message pre-filled.
+               See README → "Contact form" to connect a real form backend (e.g. Formspree). -->
+          <form class="form" id="contactForm" novalidate data-reveal style="--d:.08s">
+            <div class="field">
+              <label for="cf-name">Name</label>
+              <input id="cf-name" name="name" type="text" autocomplete="name" required placeholder="Your name">
+            </div>
+            <div class="field">
+              <label for="cf-email">Email</label>
+              <input id="cf-email" name="email" type="email" autocomplete="email" required placeholder="you@example.com">
+            </div>
+            <div class="field">
+              <label for="cf-details">Project Details</label>
+              <textarea id="cf-details" name="details" rows="5" required placeholder="What are we making? Format, length, deadline, references…"></textarea>
+            </div>
+            <button class="btn btn--primary btn--block" type="submit">
+              Send Message
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            </button>
+            <p class="form__note" id="formNote" role="status">Clicking send opens your email app with your message ready to go.</p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__big" aria-hidden="true">Let's make it <em>move.</em></div>
+      <div class="footer__inner">
+        <div class="footer__brand">
+          <p class="footer__name">Vivek Ramola © <span id="year">2026</span></p>
+          <p class="footer__role">Video Editor &amp; Motion Graphics Designer</p>
+        </div>
+        <nav aria-label="Footer">
+          <ul class="footer__nav">
+            <li><a href="#work">Work</a></li>
+            <li><a href="#showreel">Showreel</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#process">Process</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </nav>
+        <div class="footer__social">
+          <a class="icon-btn" href="#" aria-label="Instagram" data-placeholder><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".6"/></svg></a>
+          <a class="icon-btn" href="#" aria-label="LinkedIn" data-placeholder><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M8 10v7M8 7v.01M12 17v-4a2 2 0 014 0v4M12 10v7"/></svg></a>
+          <a class="icon-btn" href="#" aria-label="Behance" data-placeholder><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7h5a2.5 2.5 0 010 5H3zM3 12h5.5a2.5 2.5 0 010 5H3zM14 13.5h7a3.5 3.5 0 10-1 2.5M15 7h5"/></svg></a>
+          <a class="icon-btn" href="mailto:vivekramola119@gmail.com" aria-label="Email"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg></a>
+          <a class="icon-btn icon-btn--top" href="#top" aria-label="Back to top"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5M6 11l6-6 6 6"/></svg></a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ============ VIDEO MODAL ============ -->
+  <dialog class="modal" id="videoModal" aria-labelledby="modalTitle">
+    <div class="modal__inner">
+      <div class="modal__bar">
+        <div>
+          <p class="modal__cat" id="modalCat"></p>
+          <h3 class="modal__title" id="modalTitle"></h3>
+        </div>
+        <button class="icon-btn modal__close" id="modalClose" type="button" aria-label="Close video">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+        </button>
+      </div>
+      <div class="modal__media" id="modalMedia"></div>
+    </div>
+  </dialog>
+
+  <script src="script.js" defer></script>
+</body>
+</html>

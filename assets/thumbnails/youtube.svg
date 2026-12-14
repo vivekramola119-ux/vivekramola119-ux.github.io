@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480" width="1280" height="960">
+  <rect width="640" height="480" fill="#141414"/>
+  <rect x="70" y="70" width="500" height="281" rx="14" fill="#0B0B0B" stroke="#ffffff" stroke-opacity=".16"/>
+  <rect x="96" y="100" width="190" height="16" rx="4" fill="#ffffff" fill-opacity=".85"/>
+  <rect x="96" y="124" width="130" height="12" rx="4" fill="#ffffff" fill-opacity=".35"/>
+  <circle cx="320" cy="210" r="38" fill="#CEF49E"/>
+  <path d="M308 192v36l30-18z" fill="#0B0B0B"/>
+  <rect x="96" y="318" width="448" height="4" rx="2" fill="#ffffff" fill-opacity=".18"/>
+  <rect x="96" y="318" width="270" height="4" rx="2" fill="#CEF49E"/>
+  <g fill="#0B0B0B"><rect x="176" y="317" width="3" height="6"/><rect x="262" y="317" width="3" height="6"/><rect x="410" y="317" width="3" height="6"/></g>
+  <circle cx="366" cy="320" r="7" fill="#CEF49E"/>
+  <text x="40" y="430" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" letter-spacing="3" fill="#CEF49E">YOUTUBE LONG-FORM</text>
+  <text x="600" y="430" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="13" letter-spacing="2" fill="#A0A0A0">16:9 · REPLACE THUMBNAIL</text>
+</svg>
